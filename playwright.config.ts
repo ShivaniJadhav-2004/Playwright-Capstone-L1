@@ -5,7 +5,7 @@ export default defineConfig({
   testDir: './tests',
   fullyParallel: true,
   forbidOnly: Boolean(process.env.CI),
-  retries: process.env.CI ? 2 : 1,
+  retries: 2,
   workers: 1,
   timeout: 60_000,
   expect: {
@@ -20,6 +20,7 @@ export default defineConfig({
     ['list'],
     ['html', { outputFolder: 'reports/html', open: 'never' }],
     ['json', { outputFile: 'reports/results.json' }],
+    ['allure-playwright', { resultsDir: 'allure-results' }],
   ],
   outputDir: 'test-results',
   snapshotPathTemplate: '{testDir}/__screenshots__{/projectName}/{arg}{ext}',

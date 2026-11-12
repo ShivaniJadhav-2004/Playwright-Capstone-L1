@@ -3,6 +3,8 @@ playwright-report/
 reports/*.json
 test-results/
 reports/html/
+reports/allure/
+allure-results/
 playwright/.cache/
 .env
 .env.*

@@ -44,7 +44,7 @@ reports/                HTML and JSON execution reports
 tests/__screenshots__/  Browser-specific visual baselines
 ```
 
-`playwright.config.ts` centralizes browser projects, timeouts, retries, reporters, and failure artifacts. One retry is enabled locally (two in CI) because the publicly hosted system can intermittently return upstream 5xx errors. Tests use semantic roles and stable application `data-qa` attributes where possible; locator auto-waiting and web-first assertions provide synchronization instead of fixed sleeps. Custom fixtures construct page objects per test, while account data and product-search cases are kept separate from test logic.
+`playwright.config.ts` centralizes browser projects, timeouts, retries, reporters, and failure artifacts. Two retries are enabled because the publicly hosted system can intermittently return upstream errors or a queue-full page. Tests use semantic roles and stable application `data-qa` attributes where possible; locator auto-waiting and web-first assertions provide synchronization instead of fixed sleeps. Custom fixtures construct page objects per test, while account data and product-search cases are kept separate from test logic.
 
 ## Running and debugging
 
