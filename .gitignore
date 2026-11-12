@@ -1,0 +1,9 @@
+node_modules/
+playwright-report/
+reports/*.json
+test-results/
+reports/html/
+playwright/.cache/
+.env
+.env.*
+!.env.example
